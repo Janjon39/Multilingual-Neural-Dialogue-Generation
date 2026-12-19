@@ -1,0 +1,1 @@
+{ "name": "report-tools", "private": true, "description": "Builds report/report.docx from report/report.md", "dependencies": { "docx": "^9.5.0" } }
