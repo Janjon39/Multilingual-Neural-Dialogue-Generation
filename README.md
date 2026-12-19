@@ -224,8 +224,15 @@ outputs/
     └── spm_joint16k.vocab
 ```
 
-Checkpoint download links will be provided separately when available.
+### Download Trained Models
 
+The trained checkpoints are available in the GitHub Release.
+
+[Download Trained Models (1.28 GB)](https://github.com/Janjon39/Multilingual-Neural-Dialogue-Generation/releases/download/v1.0.0/trained_models.zip)
+
+Extract the downloaded ZIP file inside the `outputs/` directory.
+
+Make sure the extracted checkpoints are located at `outputs/checkpoints/`.
 Raw and processed datasets are also excluded from the repository. Dataset preparation is documented in the project notebooks.
 
 ### 5. Run the Application
